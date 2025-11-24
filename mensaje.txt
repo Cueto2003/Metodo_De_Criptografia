@@ -1,0 +1,3 @@
+La criptografía es una disciplina que se encarga de proteger la información mediante técnicas que la transforman en datos ilegibles para quienes no tienen autorización para acceder a ella. Se utiliza principalmente para garantizar la confidencialidad, integridad y autenticidad de la información, especialmente en entornos digitales como internet.
+Gracias a la criptografía, podemos realizar transacciones seguras, enviar mensajes privados y proteger datos sensibles frente a posibles amenazas. 
+Su uso es fundamental en áreas como la ciberseguridad, las comunicaciones, la banca digital y muchas otras.
